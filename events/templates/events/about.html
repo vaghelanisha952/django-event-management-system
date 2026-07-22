@@ -1,0 +1,83 @@
+{% extends "events/base.html" %}
+
+{% block content %}
+
+<section class="py-5" style="background:#f8f9fa; min-height:90vh;">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80"
+class="img-fluid rounded-4 shadow-lg">
+
+</div>
+
+<div class="col-lg-6">
+
+<span class="badge bg-primary mb-3 fs-6">
+About EventHub
+</span>
+
+<h1 class="fw-bold display-5 mb-4">
+Your Smart Event Management Platform
+</h1>
+
+<p class="lead text-muted">
+
+EventHub is a modern Event Management System built using Django.
+It allows users to discover workshops, conferences, seminars,
+festivals and book tickets online within seconds.
+
+</p>
+
+<p class="text-muted">
+
+Our platform provides a fast, secure and user-friendly experience
+for both organizers and attendees.
+
+</p>
+
+<div class="row mt-4">
+
+<div class="col-6 mb-3">
+
+✅ Online Booking
+
+</div>
+
+<div class="col-6 mb-3">
+
+✅ Secure Login
+
+</div>
+
+<div class="col-6 mb-3">
+
+✅ Event Dashboard
+
+</div>
+
+<div class="col-6 mb-3">
+
+✅ Instant Confirmation
+
+</div>
+
+</div>
+
+<a href="{% url 'home' %}" class="btn btn-primary btn-lg mt-3">
+Back Home
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,220 @@
+#jazzy-navbar {
+    min-height: 52px;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.brand-link {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    min-height: 56px;
+    padding: 8px 16px !important;
+    overflow: hidden;
+}
+
+.brand-link .brand-image {
+    width: 38px !important;
+    height: 38px !important;
+    max-height: none !important;
+    min-width: 38px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    margin: 0 !important;
+    padding: 1px;
+    background: #ffffff;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    transform: none;
+}
+
+.brand-link .brand-text {
+    color: #ffffff !important;
+    font-size: 20px;
+    line-height: 1;
+    font-weight: 700 !important;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.user-panel {
+    align-items: center;
+    padding: 10px 8px 12px;
+}
+
+.user-panel .image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+}
+
+.user-panel .image img {
+    width: 30px !important;
+    height: 30px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.user-panel .info {
+    padding-left: 8px;
+}
+
+#jazzy-navbar .navbar-nav:first-child {
+    align-items: center;
+    gap: 4px;
+}
+
+#jazzy-navbar .nav-link {
+    color: #0f172a !important;
+    opacity: 1 !important;
+    font-weight: 600;
+}
+
+#jazzy-navbar .nav-link:hover,
+#jazzy-navbar .nav-link:focus {
+    color: #047857 !important;
+    background: #ecfdf5;
+}
+
+#jazzy-navbar .nav-link[data-lte-toggle="sidebar"] {
+    width: 34px;
+    height: 34px;
+    margin-right: 6px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #111827 !important;
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+}
+
+#jazzy-navbar .nav-link[data-lte-toggle="sidebar"] i {
+    color: #111827 !important;
+    font-size: 16px;
+}
+
+#jazzy-navbar .nav-item.d-none.d-sm-inline-block .nav-link {
+    border-radius: 8px;
+    padding: 7px 10px;
+}
+
+#jazzy-navbar .nav-item.d-none.d-sm-inline-block .nav-link[href="/"] {
+    color: #047857 !important;
+}
+
+#jazzy-navbar .form-control-navbar {
+    border-color: #d1d5db;
+    color: #111827;
+}
+
+#jazzy-navbar .btn-navbar {
+    border-color: #d1d5db;
+    color: #111827;
+}
+
+.login-page {
+    background: #eef2f7;
+}
+
+.login-page .login-box {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.login-page .login-logo,
+.login-page .brand-link {
+    overflow: hidden;
+}
+
+.login-page .login-logo img,
+.login-page .brand-image {
+    width: 180px !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain;
+}
+
+.login-page .card {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.change-form .content,
+.change-list .content {
+    background: #f8fafc;
+}
+
+.change-form #content h1 {
+    margin-bottom: 16px;
+    color: #111827;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.change-form .card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.07);
+}
+
+.change-form .nav-tabs {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.change-form .nav-tabs .nav-link {
+    color: #475569;
+    border-radius: 7px 7px 0 0;
+    font-weight: 600;
+}
+
+.change-form .nav-tabs .nav-link.active {
+    color: #047857;
+    border-color: #d1d5db #d1d5db #ffffff;
+    background: #ffffff;
+}
+
+.change-form .form-row,
+.change-form .form-group {
+    margin-bottom: 16px;
+}
+
+.change-form label {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.change-form input[type="text"],
+.change-form input[type="email"],
+.change-form input[type="password"],
+.change-form input[type="url"],
+.change-form input[type="number"],
+.change-form select,
+.change-form textarea {
+    min-height: 40px;
+    border-color: #d1d5db;
+    border-radius: 7px;
+    color: #111827;
+}
+
+.change-form .help,
+.change-form .help-block,
+.change-form .form-text {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.submit-row .btn {
+    border-radius: 7px;
+    font-weight: 600;
+}

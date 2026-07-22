@@ -1,0 +1,115 @@
+{% extends 'events/base.html' %}
+
+{% block title %}
+My Bookings
+{% endblock %}
+
+
+{% block content %}
+
+<div class="container py-5">
+
+    <h1 class="mb-4 fw-bold">
+        {% if is_admin_view %}
+            All Bookings
+        {% else %}
+            My Bookings
+        {% endif %}
+    </h1>
+
+
+    {% if bookings %}
+
+        {% for booking in bookings %}
+
+        <div class="card shadow-sm border-0 mb-4">
+
+            <div class="card-body">
+
+                <h3 class="fw-bold">
+                    {{ booking.event.title }}
+                </h3>
+
+                <span class="badge {% if is_admin_view %}bg-dark{% else %}bg-success{% endif %} mb-3">
+                    {{ booking.status }}
+                </span>
+
+                {% if is_admin_view %}
+                    <p class="mb-2">
+                        <strong>Customer :</strong>
+                        {{ booking.customer_name }}
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Email :</strong>
+                        {{ booking.email }}
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Phone :</strong>
+                        {{ booking.phone }}
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>User :</strong>
+                        {% if booking.user %}
+                            {{ booking.user.username }}
+                        {% else %}
+                            Guest
+                        {% endif %}
+                    </p>
+                {% endif %}
+
+                <p>
+                    <strong>Date :</strong>
+                    {{ booking.event.event_date }}
+                </p>
+
+
+                <p>
+                    <strong>Venue :</strong>
+                    {{ booking.event.venue }}
+                </p>
+
+
+                <p>
+                    <strong>Tickets :</strong>
+                    {{ booking.number_of_tickets }}
+                </p>
+
+
+                <p>
+                    <strong>Booked On :</strong>
+                    {{ booking.booked_at }}
+                </p>
+
+                {% if is_admin_view %}
+                    <p class="mb-0">
+                        <strong>Tickets :</strong>
+                        {{ booking.number_of_tickets }}
+                    </p>
+                {% endif %}
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+
+    {% else %}
+
+        <div class="alert alert-warning">
+            {% if is_admin_view %}
+                No bookings found yet.
+            {% else %}
+                You have not booked any events yet.
+            {% endif %}
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}
